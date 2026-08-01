@@ -1,0 +1,56 @@
+{
+  "id": "rack-pinion-cnc-machine",
+  "name": "3D Printed Rack & Pinion CNC Machine, OpenSCAD remaster",
+  "creatorAlias": "jamie",
+  "summary": "A mostly-printed rack & pinion 3-axis CNC machine, reverse-engineered into parametric OpenSCAD.",
+  "entry": "machine.scad",
+  "files": [
+    "assembly.scad",
+    "core.scad",
+    "end_support.scad",
+    "gears.scad",
+    "helpers.scad",
+    "linear_pinion.scad",
+    "linear_rack.scad",
+    "machine.scad",
+    "params.scad",
+    "stage.scad",
+    "tool_stick.scad",
+    "tri_support.scad",
+    "z_lift_plate.scad",
+    "z_pinion.scad",
+    "z_plate_common.scad",
+    "z_rack.scad",
+    "z_rail_cap.scad",
+    "z_rail_support.scad",
+    "z_tool_plate.scad"
+  ],
+  "parameterFiles": [
+    "machine.scad",
+    "params.scad"
+  ],
+  "attribution": {
+    "basedOn": "Remix of “MPR&P-V3… a Mostly-Printed Rack&Pinion CNC Machine” by dkj4linux",
+    "source": {
+      "label": "Printables model 1795824",
+      "url": "https://www.printables.com/model/1795824"
+    },
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "parameters": {
+    "x_travel": {
+      "type": "number",
+      "label": "X carriage position",
+      "unit": "mm",
+      "default": 247.5,
+      "min": 0,
+      "max": 495,
+      "step": 0.5,
+      "description": "Where the X carriage sits along the gantry in the rendered pose.",
+      "group": "Machine"
+    }
+  }
+}
