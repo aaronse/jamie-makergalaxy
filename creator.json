@@ -1,0 +1,15 @@
+{
+  "alias": "jamie",
+  "name": "Jamie",
+  "bio": "Reverse-engineers printed machines into parametric OpenSCAD so every part can be resized instead of remodelled.",
+  "links": [
+    {
+      "label": "Printables",
+      "url": "https://www.printables.com/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/aaronse/jamie-makergalaxy"
+    }
+  ]
+}
