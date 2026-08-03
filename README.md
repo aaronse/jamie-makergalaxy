@@ -1,6 +1,6 @@
 # jamie-makergalaxy
 
-Jamie's parametric OpenSCAD projects, published for [Maker Galaxy](https://makergalaxy.org) Studio.
+Jamie's parametric OpenSCAD projects, published for [Maker Galaxy](https://makergalaxy.com) Studio.
 
 ## Projects
 
